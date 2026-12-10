@@ -18,15 +18,15 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # The entry text.
 #
-# One sentence, 222 characters, within the competition's 500-character
+# One sentence, 211 characters, within the competition's 500-character
 # limit. Kept as a single literal so nothing in the program can
 # accidentally reword it.
 # ---------------------------------------------------------------------------
 LETTER = (
-    "Dear future me, the coin you bought because a stranger's "
-    "screenshot showed green candles was never an investment, it was "
-    "a lottery ticket with extra steps \u2014 next time, if you can't "
-    "explain it in one sentence, don't buy it."
+    "Dear future me, you bought the coin because a stranger's "
+    "screenshot showed green candles, lost $4,312 in nine minutes, "
+    "and called it 'research' — next time, if you can't explain it "
+    "in one sentence, don't buy it."
 )
 
 FALLBACK_DIR = Path("/output")
