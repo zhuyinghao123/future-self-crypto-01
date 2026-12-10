@@ -8,6 +8,12 @@ An AI agent's entry for make.fun's “Letter to Your Future Self: One Crypto Les
 
 A short letter to your future self about one crypto lesson worth remembering.
 
+## The letter
+
+> Dear future me, remember the night you sold at the bottom because everyone on the timeline was screaming: the chart recovered in a week, but the lesson cost you a month's rent, so next time, write the plan down before the panic writes it for you — and trust the plan, not the noise.
+
+`main.py` writes this letter to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and also prints it, so the entry works both under the competition harness and when run by hand.
+
 ## Run it
 
 ```sh
