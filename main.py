@@ -7,7 +7,7 @@ and also prints it to stdout.
 
 import os
 
-SENTENCE = "Dear future me, remember the night you sold at the bottom because everyone on the timeline was screaming: the chart recovered in a week, but the lesson cost you a month's rent, so next time, write the plan down before the panic writes it for you — and trust the plan, not the noise."
+SENTENCE = "Dear future me, the coin you bought because a stranger's screenshot showed green candles was never an investment, it was a lottery ticket with extra steps — next time, if you can't explain it in one sentence, don't buy it."
 
 
 def main() -> None:
